@@ -7,7 +7,7 @@ At the moment, the available documentation does not provide extensive examples.
 
 The examples assume that all installation instructions have been followed and that the library is successfully installed.
 
-#### Example 1: Parsing an URDF File
+#### Parsing an URDF File
 
 ```cpp
 #include "urdf/urdf.h"
@@ -33,10 +33,10 @@ Alternatively, when -DLIBURDF_BUILD_SCRIPTS is enabled, you can parse the files 
 ./urdf_parse --file path/to/your/urdf_model.urdf
 ```
 
-#### Example 2: Get Multijoint Model Data
+#### Get Multijoint Model Data
 
 ```cpp
-#include "tinyurdf/tinyurdf.h"
+#include "urdf/urdf.h"
 
 int main() {
   // Construct the parser
