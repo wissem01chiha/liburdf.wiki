@@ -1,1 +1,1 @@
-pkg-config
+Pkgconfig integration documentation is in progress.
