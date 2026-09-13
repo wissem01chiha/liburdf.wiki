@@ -1,5 +1,5 @@
-Welcome to the liburdf wiki!
-
+![GitHub last commit](https://img.shields.io/github/last-commit/wissem01chiha/liburdf)
+![GitHub License](https://img.shields.io/github/license/wissem01chiha/liburdf)
 
 liburdf is a modern, cross‑platform C++17 library for reading and writing [urdf](https://industrial-training-master.readthedocs.io/en/melodic/_source/session3/Intro-to-URDF.html) model files. It is designed to be lightweight, dependency‑free, and available with multiple language bindings.
 
