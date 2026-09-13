@@ -1,1 +1,0 @@
-Pkgconfig integration documentation is in progress.
