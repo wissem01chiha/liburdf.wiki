@@ -22,3 +22,17 @@ sudo mkdir /usr/local/lib/googletest
 sudo ln -s /usr/lib/libgtest.a /usr/local/lib/googletest/libgtest.a
 sudo ln -s /usr/lib/libgtest_main.a /usr/local/lib/googletest/libgtest_main.a
 ```
+
+How to install Ninja  
+
+- **On Windows** (via Chocolatey):  
+
+  ```bash
+  choco install ninja
+  ```
+
+- **On linux**
+
+  ```bash
+  sudo apt-get install ninja-build
+  ```
