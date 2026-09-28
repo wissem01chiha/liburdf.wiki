@@ -17,6 +17,7 @@ The project was originally derived from [urdf-api](https://docs.ros.org/en/diamo
 - [Compile-from-Source](Compile-from-Source)
 - [How-To-Use](How-To-Use)
 - [Examples](Examples)
+- [Testing](Testing)
 - [Changelog](Changelog)
 - [FAQ](FAQ)
 
