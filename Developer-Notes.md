@@ -1,3 +1,5 @@
+This page is mainly for project developers and/or contributors 
+
 How to install Google Test on ubuntu
 ----
 
@@ -36,10 +38,16 @@ How to install Ninja
   ```bash
   sudo apt-get install ninja-build
   ```
+Sanitizers
+----
+Starting from version 0.1.2, we added support for AddressSanitizer, MemorySanitizer, and UnifiedBehaviorSanitizer in CMake scripts and GitHub Actions CI.
+Support with Bazel and Windows platforms (Bazel + CMake) is not yet ready. We faced a lot of hassle with sanitizers on Windows platforms, whether using Clang or MSVC toolchains.
+
+We recommend using Unix‑based platforms when debugging sanitizer issues.
 
 
-
-## Formatter and Static Analyzer
+Formatter and Static Analyzer
+----
 
 ### Tooling
 
