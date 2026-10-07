@@ -44,8 +44,9 @@ Starting from version 0.1.2, we added support for AddressSanitizer, MemorySaniti
 Support with Bazel and Windows platforms (Bazel + CMake) is not yet ready. We faced a lot of hassle with sanitizers on Windows platforms, whether using Clang or MSVC toolchains.
 
 We recommend using Unix‑based platforms when debugging sanitizer issues.
-
-
+```bash
+sudo apt install libc++-18-dev libc++abi-18-dev
+```
 Formatter and Static Analyzer
 ----
 
