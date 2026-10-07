@@ -45,8 +45,11 @@ Support with Bazel and Windows platforms (Bazel + CMake) is not yet ready. We fa
 
 We recommend using Unix‑based platforms when debugging sanitizer issues.
 ```bash
-sudo apt install libc++-18-dev libc++abi-18-dev
+sudo apt-get install libc++1-11
 ```
+https://ubuntu.pkgs.org/22.04/ubuntu-universe-amd64/libc++1-11_11.1.0-6_amd64.deb.html
+
+
 Formatter and Static Analyzer
 ----
 
