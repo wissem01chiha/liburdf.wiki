@@ -1,6 +1,3 @@
-Changelog
-=========
-
 #### CHANGES (25-10-2026)
 
   - liburdf version 0.1.2 release
