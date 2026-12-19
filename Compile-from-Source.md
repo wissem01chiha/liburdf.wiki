@@ -144,13 +144,6 @@ To build only the shared liburdf target, run:
 bazel build //:urdf_shared
 ```
 
-#### Building Both Libraries
-
-To build both library targets explicitly, run:
-
-```bash
-bazel build //:urdf //:urdf_shared
-```
 
 #### Running Tests
 
