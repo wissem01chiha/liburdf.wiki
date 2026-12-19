@@ -115,12 +115,41 @@ The official build system for liburdf is cmake. However, bazel will continue to 
 1. C++17 compatible compiler (GCC 7.1+, Clang 5.0+, MSVC 2017+)
 2. Bazel (version >=9.0.1)
 
-#### Configuration Options
+#### Building with Bazel
 
-From the top level of the project folder run
+From the root directory of the project, run:
 
 ```bash
 bazel build //...
+```
+
+This command builds all available targets in the project, including the following liburdf library targets:
+
+- **:urdf**: Builds the liburdf library for static linking.
+- **:urdf_shared**: Builds the shared liburdf library (.dll on Windows, .so on Linux).
+
+#### Building the Static Library
+
+To build only the static liburdf target, run:
+
+```bash
+bazel build //:urdf
+```
+
+#### Building the Shared Library
+
+To build only the shared liburdf target, run:
+
+```bash
+bazel build //:urdf_shared
+```
+
+#### Building Both Libraries
+
+To build both library targets explicitly, run:
+
+```bash
+bazel build //:urdf //:urdf_shared
 ```
 
 #### Running Tests
