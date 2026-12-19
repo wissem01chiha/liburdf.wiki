@@ -125,8 +125,8 @@ bazel build //...
 
 This command builds all available targets in the project, including the following liburdf library targets:
 
-- **:urdf**: Builds the liburdf library for static linking.
-- **:urdf_shared**: Builds the shared liburdf library (.dll on Windows, .so on Linux).
+- **:urdf**: the liburdf library for static linking.
+- **:urdf_shared**: the shared liburdf library (.dll on Windows, .so on Linux).
 
 #### Building the Static Library
 
